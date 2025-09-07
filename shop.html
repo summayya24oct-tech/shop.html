@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shop</title>
+</head>
+<body>
+    <style>
+        body {
+            background-color: bisque;
+        }
+    
+        h1 {
+            text-align: center;
+            text-decoration: underline;
+            text-transform: capitalize;
+        }
+    
+        .carousel-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 300px;
+        }
+    
+        .my-slide {
+            display: none;
+            max-height: 100%;
+            max-width: 100%;
+        }
+    </style>
+    <h1>my favorite place</h1>
+    <div class="carousel-container">
+        <img class="myslide" src="r.jpg" height="300" alt="slide 1" width="300">
+        <img class="myslide" src="download.jpg" height="300" alt="slide 2" width="300">
+        <img class="myslide" src="Oip.jpg" height="300" alt="slide 3" width="300">
+    </div>
+    <script>var index = 0;
+        function carouself() {
+            var i;
+            var x = document.getElementsByClassName("myslides");
+
+            for (i = 0; i < x.length; i++) {
+                ''
+                x[i].style.display = "none";
+            }
+            index++;
+            if (index > x.length) {
+                index = 1;
+            }
+    
+                x{ index - 1 }.style.display = "block";
+
+            setTimeout(carousel, 2000);
+        }
+        carousel(); // start the carousel when the page loads
+    </script>
+</body>
+</html>
